@@ -1,0 +1,35 @@
+*{
+    background-color: rgb(14, 14, 14);
+    color: white;
+    justify-content: center;
+    font-family: Arial;
+}
+.column{
+    width: 60%;
+}
+label:hover{
+    background-color: rgba(92, 92, 92, 0.651);
+}
+label{
+    display: block;
+    margin: 1%;
+    background-color:  rgb(19, 19, 19);
+    border: 2px solid rgb(32, 32, 32);
+    padding: 10px;
+    border-radius: 25px;
+    width: 100%;
+    cursor: pointer;
+}
+footer{
+    color: yellow;
+}
+img{
+    width: 800px;
+    height: 800px;
+    margin-left: 100px;
+    
+}
+h1{
+    font-weight: bolder;
+    color: rgb(124, 43, 201);
+}
